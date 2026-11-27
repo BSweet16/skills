@@ -7,6 +7,7 @@ This repo includes these forks as git submodules:
 | --- | --- | --- |
 | `mattpocock-skills/` | [BSweet16/mattpocock-skills](https://github.com/BSweet16/mattpocock-skills) | [mattpocock/skills](https://github.com/mattpocock/skills) |
 | `pstack/` | [BSweet16/cursor-plugins](https://github.com/BSweet16/cursor-plugins) | [cursor/plugins](https://github.com/cursor/plugins) |
+| `superpowers/` | [BSweet16/superpowers](https://github.com/BSweet16/superpowers) | [obra/superpowers](https://github.com/obra/superpowers) |
 
 The `pstack/` submodule holds the whole cursor/plugins repo, and the pstack skills are in `pstack/pstack/`.
 
@@ -37,4 +38,4 @@ The `pstack/` submodule holds the whole cursor/plugins repo, and the pstack skil
    git commit -m "Update mattpocock-skills submodule"
    ```
 
-   For `pstack/`, use the same steps with `https://github.com/cursor/plugins.git` as the upstream URL.
+   For `pstack/` and `superpowers/`, use the same steps with that submodule's original repo URL from the table above as the upstream URL.
