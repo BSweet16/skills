@@ -1,3 +1,6 @@
-[submodule "skills"]
-	path = skills
-	url = https://github.com/mattpocock/skills.git
+[submodule "mattpocock-skills"]
+	path = mattpocock-skills
+	url = https://github.com/BSweet16/mattpocock-skills.git
+[submodule "pstack"]
+	path = pstack
+	url = https://github.com/BSweet16/cursor-plugins.git
