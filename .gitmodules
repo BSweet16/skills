@@ -4,6 +4,3 @@
 [submodule "pstack"]
 	path = pstack
 	url = https://github.com/BSweet16/cursor-plugins.git
-[submodule "superpowers"]
-	path = superpowers
-	url = https://github.com/BSweet16/superpowers.git
