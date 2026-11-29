@@ -1,0 +1,15 @@
+# Extra skills that the top-level skills need. install-skills.sh and install-skills.ps1
+# install these alongside the top-level skills.
+#
+# Top-level skills are the ones each upstream publishes for Claude Code:
+#   - Matt Pocock's skills listed in mattpocock-skills/.claude-plugin/plugin.json
+#   - pstack's skills in pstack/harness/pstack/claude-code/skills
+# Every other skill in this repo is installed only if it is listed here.
+#
+# One skill per line: a skill name (the folder name) or a path relative to the repo root.
+# Text after # is a comment. Note which top-level skill needs each one, e.g.
+#   deslop    # needed by some-top-level-skill
+#
+# None are listed yet: no top-level skill currently depends on another skill in this repo.
+# (pstack's poteto-help mentions deslop, control-cli, control-ui and orchestrate, but only
+# to say they are not part of pstack.)
